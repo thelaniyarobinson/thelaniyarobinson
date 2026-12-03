@@ -1,26 +1,20 @@
 # Hi, I’m La’Niya 👋🏽
 
-I’m a Computer Information Systems student at Georgia State University, minoring in Economics, and a Realtor® with experience in sales, client relationships, and business development.
+I’m studying Computer Information Systems with a minor in Economics at Georgia State University, graduating in December 2027. My background in sales, client relationships, and business development informs my interest in sales engineering, AI, and business technology.
 
-I’m exploring how AI, data, and technology can solve business problems and create better experiences for people.
+I’m exploring how technology can solve business problems and improve customer experiences.
 
-## My Portfolio
+## Portfolio
 
-Explore my projects, experience, education, and the person behind the work.
+[Explore my technology portfolio](https://thelaniyarobinson.github.io/)
 
-[Visit my portfolio](https://thelaniyarobinson.github.io/)
+## Featured Project: Matchflow
 
-## Featured Project
+A soccer tracking and clip creation application developed during the US Soccer × ColorStack Tech League Hackathon.
 
-### Matchflow
+My contributions included product concept, feature direction, UX, naming, branding, testing, and presentation. Yateeka led development, Amy contributed to design and presentation, and Madhuri provided feedback and review.
 
-A soccer tracking and clip making application developed during the US Soccer × ColorStack Tech League Hackathon.
-
-I contributed to product concept, feature direction, UX, naming, branding, testing, and presentation while collaborating with the team throughout development.
-
-Yateeka led development, Amy contributed to design and presentation, and Madhuri provided feedback and review.
-
-[Try the live demo](https://matchflowgirly.netlify.app/)
+[Case study](https://thelaniyarobinson.github.io/matchflow.html) | [Live demo](https://matchflowgirly.netlify.app/)
 
 ## Currently Learning & Building
 
@@ -33,20 +27,13 @@ Yateeka led development, Amy contributed to design and presentation, and Madhuri
 
 * Client relationship management and communication
 * Lead generation and business development
-* Product thinking and a people first perspective
-* Real estate and sales experience
+* Product thinking and user experience
+* Sales and real estate industry experience
 
 ## Interests
 
-Technology Sales • AI • Data • FinTech • Product • Real Estate Technology • Commercial Real Estate
-
-## Beyond Technology
-
-Born in the Bronx, New York. I also model and have been featured in a magazine. My favorite foods are pizza and tacos, and my favorite game is Minecraft.
+Sales Engineering • AI • Data • FinTech • Product • Real Estate Technology
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/laniyarobinson/) • [Portfolio](https://thelaniyarobinson.github.io/) • [Email](mailto:laniya@laniyadanyelle.com)
-
-
-7:43 PM
+[LinkedIn](https://www.linkedin.com/in/laniyarobinson/) | [Portfolio](https://thelaniyarobinson.github.io/) | [Email](mailto:laniya@laniyadanyelle.com)
